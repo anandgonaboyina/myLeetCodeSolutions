@@ -63,6 +63,18 @@
       "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Beginner-Problems/Basic-Math/Count-number-of-odd-digits-in-a-number",
       "url": "https://takeuforward.org/practice/dsa/count-number-of-odd-digits-in-a-number",
       "lastUpdated": "2026-10-15T19:15:16.914Z"
+    },
+    "1603-design-parking-system": {
+      "problemName": "1603-design-parking-system",
+      "platform": "leetcode",
+      "category": "Design",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Design/1603-design-parking-system/1603-design-parking-system.cpp",
+      "folderPath": "Design/1603-design-parking-system",
+      "commitMsg": "Time: 21 ms (83.36%), Space: 38.8 MB (33.61%) - LeetHub",
+      "url": "https://leetcode.com/problems/design-parking-system/submissions/2209095707/?envType=problem-list-v2&envId=design",
+      "lastUpdated": "2026-12-04T05:50:59.109Z"
     }
   }
 }
