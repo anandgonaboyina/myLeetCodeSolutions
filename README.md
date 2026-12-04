@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [1603-design-parking-system](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Design/1603-design-parking-system) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## String
 |  |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0054-spiral-matrix) |
+| [1603-design-parking-system](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Design/1603-design-parking-system) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Union-Find
 |  |
@@ -349,5 +351,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0155-min-stack) |
+| [1603-design-parking-system](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Design/1603-design-parking-system) |
 <!---LeetCode Topics End-->
 
