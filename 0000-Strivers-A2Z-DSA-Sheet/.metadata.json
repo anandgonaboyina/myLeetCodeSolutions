@@ -87,6 +87,18 @@
       "commitMsg": "Time: 0 ms (100%), Space: 9.9 MB (90.38%) - LeetHub",
       "url": "https://leetcode.com/problems/implement-stack-using-queues/",
       "lastUpdated": "2026-12-07T07:53:10.543Z"
+    },
+    "0705-design-hashset": {
+      "problemName": "0705-design-hashset",
+      "platform": "leetcode",
+      "category": "Array",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Array/0705-design-hashset/0705-design-hashset.cpp",
+      "folderPath": "Array/0705-design-hashset",
+      "commitMsg": "Time: 228 ms (5.03%), Space: 45.7 MB (99.85%) - LeetHub",
+      "url": "https://leetcode.com/problems/design-hashset/",
+      "lastUpdated": "2026-12-07T08:32:23.773Z"
     }
   }
 }
