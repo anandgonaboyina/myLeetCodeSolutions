@@ -75,6 +75,18 @@
       "commitMsg": "Time: 21 ms (83.36%), Space: 38.8 MB (33.61%) - LeetHub",
       "url": "https://leetcode.com/problems/design-parking-system/submissions/2209095707/?envType=problem-list-v2&envId=design",
       "lastUpdated": "2026-12-04T05:50:59.109Z"
+    },
+    "0225-implement-stack-using-queues": {
+      "problemName": "0225-implement-stack-using-queues",
+      "platform": "leetcode",
+      "category": "Stack",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Stack/0225-implement-stack-using-queues/0225-implement-stack-using-queues.cpp",
+      "folderPath": "Stack/0225-implement-stack-using-queues",
+      "commitMsg": "Time: 0 ms (100%), Space: 9.9 MB (90.38%) - LeetHub",
+      "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "lastUpdated": "2026-12-07T07:21:25.895Z"
     }
   }
 }
