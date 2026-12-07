@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
 | [0875-koko-eating-bananas](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0875-koko-eating-bananas) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0645-set-mismatch) |
+| [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Binary Search
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0328-odd-even-linked-list) |
+| [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
@@ -353,10 +356,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Stack/0225-implement-stack-using-queues) |
+| [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
 | [1603-design-parking-system](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Design/1603-design-parking-system) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Stack/0225-implement-stack-using-queues) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
 <!---LeetCode Topics End-->
 
