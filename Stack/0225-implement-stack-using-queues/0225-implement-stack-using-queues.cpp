@@ -1,3 +1,39 @@
+// oops design minimal state variables
+class MyStack {
+    queue<int> q;
+public:
+    void push(int x)
+    {
+        q.push(x);
+        int n = q.size();
+        for(int i=0; i<n-1; i++)
+        {
+            q.push(q.front());
+            q.pop();
+        }
+    }
+    int pop()
+    {
+        int last = q.front();
+        q.pop();
+        return last;
+    }
+    int top()
+    {
+        return q.front();
+    }
+    bool empty()
+    {
+        return q.empty();
+    }
+
+};
+
+
+
+
+// intial trail
+/*
 class MyStack {
     queue<int> q;
     int topN = -1;
@@ -34,6 +70,8 @@ public:
         return q.empty();
     }
 };
+
+*/
 
 /**
  * Your MyStack object will be instantiated and called as such:
