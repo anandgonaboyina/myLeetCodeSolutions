@@ -96,9 +96,9 @@
       "language": "cpp",
       "githubPath": "Array/0705-design-hashset/0705-design-hashset.cpp",
       "folderPath": "Array/0705-design-hashset",
-      "commitMsg": "Time: 264 ms (5.03%), Space: 45.8 MB (98.72%) - LeetHub",
+      "commitMsg": "Time: 45 ms (45.2%), Space: 58.5 MB (20.14%) - LeetHub",
       "url": "https://leetcode.com/problems/design-hashset/",
-      "lastUpdated": "2026-12-07T08:39:33.607Z"
+      "lastUpdated": "2026-12-07T08:58:25.592Z"
     }
   }
 }
