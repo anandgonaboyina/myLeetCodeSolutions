@@ -2,6 +2,32 @@ class MyHashSet {
     vector<int> vt;
 public:
     MyHashSet() {
+        vt.resize(100001, false);
+    }
+    
+    void add(int key) {
+        vt[key] = true;
+    }
+    
+    void remove(int key) {
+        vt[key] = false;
+    }
+    
+    bool contains(int key) {
+        return vt[key];
+    }
+};
+
+/**
+
+
+
+
+//bit optimized but still O(1) for contains and remove
+class MyHashSet {
+    vector<int> vt;
+public:
+    MyHashSet() {
         
     }
     
@@ -33,7 +59,18 @@ public:
     }
 };
 
-/**  intial trail too much time taking 5% beats
+
+
+
+
+
+
+
+
+
+
+
+  intial trail too much time taking 5% beats
 /* Your MyHashSet object will be instantiated and called as such:
 class MyHashSet {
     vector<int> vt;
