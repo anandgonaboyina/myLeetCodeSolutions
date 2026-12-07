@@ -1,3 +1,40 @@
+//for big k values the array size get too big so space limit exceed
+class MyHashSet {
+    int numBuckets;
+    vector<list<int>> buckets;
+public:
+    MyHashSet() {
+        numBuckets = 1000;
+        buckets.resize(numBuckets);
+    }
+    int hashMapFunction(int k)
+    {
+        return k % numBuckets;
+    }
+
+    void add(int key) {
+        if(contains(key)) return;
+        int i = hashMapFunction(key);
+        buckets[i].push_back(key);
+    }
+    
+    void remove(int key) {
+        int i = hashMapFunction(key);
+        buckets[i].remove(key);
+    }
+    
+    bool contains(int key) {
+        int k = hashMapFunction(key);
+        for(auto it = buckets[k].begin(); it != buckets[k].end(); it++)
+        {
+            if(*it == key) return true;
+        }
+        return false;
+    }
+};
+
+/**
+// as 0 <= k <= 10^6 so a coO(1)
 class MyHashSet {
     vector<int> vt;
 public:
@@ -17,10 +54,6 @@ public:
         return vt[key];
     }
 };
-
-/**
-
-
 
 
 //bit optimized but still O(1) for contains and remove
