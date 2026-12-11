@@ -99,6 +99,17 @@
       "commitMsg": "Time: 44 ms (47.71%), Space: 48.5 MB (70.82%) - LeetHub",
       "url": "https://leetcode.com/problems/design-hashset/",
       "lastUpdated": "2026-12-07T09:46:25.398Z"
+    },
+    "https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not": {
+      "problemName": "Check if the i-th bit is Set or Not",
+      "category": "General",
+      "subcategory": "",
+      "language": "cpp",
+      "extension": ".cpp",
+      "githubPath": "0000-Strivers-A2Z-DSA-Sheet/General/Check-if-the-i-th-bit-is-Set-or-Not/solution.cpp",
+      "folderPath": "0000-Strivers-A2Z-DSA-Sheet/General/Check-if-the-i-th-bit-is-Set-or-Not",
+      "url": "https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not",
+      "lastUpdated": "2026-12-11T13:46:23.494Z"
     }
   }
 }
