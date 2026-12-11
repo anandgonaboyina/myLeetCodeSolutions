@@ -110,6 +110,17 @@
       "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Check-if-the-i-th-bit-is-Set-or-Not",
       "url": "https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not",
       "lastUpdated": "2026-12-11T13:46:51.908Z"
+    },
+    "https://takeuforward.org/practice/dsa/check-if-a-number-is-odd-or-not": {
+      "problemName": "Check if a Number is Odd or Not",
+      "category": "Bit-Manipulation",
+      "subcategory": "",
+      "language": "cpp",
+      "extension": ".cpp",
+      "githubPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Check-if-a-Number-is-Odd-or-Not/solution.cpp",
+      "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Check-if-a-Number-is-Odd-or-Not",
+      "url": "https://takeuforward.org/practice/dsa/check-if-a-number-is-odd-or-not",
+      "lastUpdated": "2026-12-11T13:57:30.230Z"
     }
   }
 }
