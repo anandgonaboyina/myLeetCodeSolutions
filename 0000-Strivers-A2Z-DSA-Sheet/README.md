@@ -143,7 +143,7 @@
 | [Combination Sum III](Combination-Sum-III) | [.cpp](Combination-Sum-III/solution.cpp) |
 | [Letter Combinations of a Phone Number](Letter-Combinations-of-a-Phone-Number) | [.cpp](Letter-Combinations-of-a-Phone-Number/solution.cpp) |
 | [Palindrome partitioning](Palindrome-partitioning) | [.cpp](Palindrome-partitioning/solution.cpp) |
-| [Check if the i-th bit is Set or Not](Check-if-the-i-th-bit-is-Set-or-Not) | [.cpp](Check-if-the-i-th-bit-is-Set-or-Not/solution.cpp) |
+| [Check if the i-th bit is Set or Not](https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not) | General | [solution.cpp](General/Check-if-the-i-th-bit-is-Set-or-Not/solution.cpp) |
 | [Check if a Number is Odd or Not](Check-if-a-Number-is-Odd-or-Not) | [.cpp](Check-if-a-Number-is-Odd-or-Not/solution.cpp) |
 | [Check if a Number is Power of 2 or Not](Check-if-a-Number-is-Power-of-2-or-Not) | [.cpp](Check-if-a-Number-is-Power-of-2-or-Not/solution.cpp) |
 | [Count the Number of Set Bits](Count-the-Number-of-Set-Bits) | [.cpp](Count-the-Number-of-Set-Bits/solution.cpp) |
