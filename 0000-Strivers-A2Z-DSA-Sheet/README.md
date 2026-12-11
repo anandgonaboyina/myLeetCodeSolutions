@@ -144,7 +144,7 @@
 | [Letter Combinations of a Phone Number](Letter-Combinations-of-a-Phone-Number) | [.cpp](Letter-Combinations-of-a-Phone-Number/solution.cpp) |
 | [Palindrome partitioning](Palindrome-partitioning) | [.cpp](Palindrome-partitioning/solution.cpp) |
 | [Check if the i-th bit is Set or Not](https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not) | Bit Manipulation | [solution.cpp](Bit-Manipulation/Check-if-the-i-th-bit-is-Set-or-Not/solution.cpp) |
-| [Check if a Number is Odd or Not](Check-if-a-Number-is-Odd-or-Not) | [.cpp](Check-if-a-Number-is-Odd-or-Not/solution.cpp) |
+| [Check if a Number is Odd or Not](https://takeuforward.org/practice/dsa/check-if-a-number-is-odd-or-not) | Bit-Manipulation | [solution.cpp](Bit-Manipulation/Check-if-a-Number-is-Odd-or-Not/solution.cpp) |
 | [Check if a Number is Power of 2 or Not](Check-if-a-Number-is-Power-of-2-or-Not) | [.cpp](Check-if-a-Number-is-Power-of-2-or-Not/solution.cpp) |
 | [Count the Number of Set Bits](Count-the-Number-of-Set-Bits) | [.cpp](Count-the-Number-of-Set-Bits/solution.cpp) |
 | [Swap Two Numbers](Swap-Two-Numbers) | [.cpp](Swap-Two-Numbers/solution.cpp) |
