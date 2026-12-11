@@ -102,14 +102,14 @@
     },
     "https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not": {
       "problemName": "Check if the i-th bit is Set or Not",
-      "category": "General",
+      "category": "Bit Manipulation",
       "subcategory": "",
       "language": "cpp",
       "extension": ".cpp",
-      "githubPath": "0000-Strivers-A2Z-DSA-Sheet/General/Check-if-the-i-th-bit-is-Set-or-Not/solution.cpp",
-      "folderPath": "0000-Strivers-A2Z-DSA-Sheet/General/Check-if-the-i-th-bit-is-Set-or-Not",
+      "githubPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Check-if-the-i-th-bit-is-Set-or-Not/solution.cpp",
+      "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Check-if-the-i-th-bit-is-Set-or-Not",
       "url": "https://takeuforward.org/practice/dsa/check-if-the-i-th-bit-is-set-or-not",
-      "lastUpdated": "2026-12-11T13:46:23.494Z"
+      "lastUpdated": "2026-12-11T13:46:51.908Z"
     }
   }
 }
