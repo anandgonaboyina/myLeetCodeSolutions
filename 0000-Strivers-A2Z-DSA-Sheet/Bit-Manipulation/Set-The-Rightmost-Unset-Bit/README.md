@@ -1,0 +1,1 @@
+<h2><a href="https://takeuforward.org/practice/dsa/set-the-rightmost-unset-bit?tab=solution">Set The Rightmost Unset Bit</a></h2><h3>Medium</h3><hr><p>Problem statement from <a href="https://takeuforward.org/practice/dsa/set-the-rightmost-unset-bit?tab=solution">Set The Rightmost Unset Bit</a> on TakeUForward.</p>
