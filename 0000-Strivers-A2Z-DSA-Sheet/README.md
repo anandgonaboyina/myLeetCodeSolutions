@@ -171,3 +171,4 @@
 | [908. Factorial of a given number](https://takeuforward.org/practice/dsa/factorial-of-a-given-number-i) | Beginner-Problems/Basic Math | [908-Factorial-of-a-given-number.cpp](Beginner-Problems/Basic-Math/908-Factorial-of-a-given-number/908-Factorial-of-a-given-number.cpp) |
 | [693. GCD of Two Numbers](https://takeuforward.org/practice/dsa/gcd-of-two-numbers) | Beginner-Problems | [693-GCD-of-Two-Numbers.cpp](Beginner-Problems/693-GCD-of-Two-Numbers/693-GCD-of-Two-Numbers.cpp) |
 | [Count number of odd digits in a number](https://takeuforward.org/practice/dsa/count-number-of-odd-digits-in-a-number) | Beginner-Problems/Basic Math | [solution.cpp](Beginner-Problems/Basic-Math/Count-number-of-odd-digits-in-a-number/solution.cpp) |
+| [Count The Number Of Set Bits](https://takeuforward.org/practice/dsa/count-the-number-of-set-bits?tab=solution) | Bit-Manipulation | [solution.cpp](Bit-Manipulation/Count-The-Number-Of-Set-Bits/solution.cpp) |
