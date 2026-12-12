@@ -144,6 +144,17 @@
       "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Count-The-Number-Of-Set-Bits",
       "url": "https://takeuforward.org/practice/dsa/count-the-number-of-set-bits?tab=solution",
       "lastUpdated": "2026-12-12T10:09:12.577Z"
+    },
+    "https://takeuforward.org/practice/dsa/set-the-rightmost-unset-bit?tab=solution": {
+      "problemName": "Set The Rightmost Unset Bit",
+      "category": "Bit-Manipulation",
+      "subcategory": "",
+      "language": "cpp",
+      "extension": ".cpp",
+      "githubPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Set-The-Rightmost-Unset-Bit/solution.cpp",
+      "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Set-The-Rightmost-Unset-Bit",
+      "url": "https://takeuforward.org/practice/dsa/set-the-rightmost-unset-bit?tab=solution",
+      "lastUpdated": "2026-12-12T10:16:59.549Z"
     }
   }
 }
