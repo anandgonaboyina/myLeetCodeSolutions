@@ -133,6 +133,17 @@
       "commitMsg": "Time: 0 ms (100%), Space: 8.2 MB (38.98%) - LeetHub",
       "url": "https://leetcode.com/problems/number-of-1-bits/",
       "lastUpdated": "2026-12-12T10:06:28.464Z"
+    },
+    "https://takeuforward.org/practice/dsa/count-the-number-of-set-bits?tab=solution": {
+      "problemName": "Count The Number Of Set Bits",
+      "category": "Bit-Manipulation",
+      "subcategory": "",
+      "language": "cpp",
+      "extension": ".cpp",
+      "githubPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Count-The-Number-Of-Set-Bits/solution.cpp",
+      "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Count-The-Number-Of-Set-Bits",
+      "url": "https://takeuforward.org/practice/dsa/count-the-number-of-set-bits?tab=solution",
+      "lastUpdated": "2026-12-12T10:09:12.577Z"
     }
   }
 }
