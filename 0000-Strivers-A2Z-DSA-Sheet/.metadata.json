@@ -155,6 +155,18 @@
       "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Set-The-Rightmost-Unset-Bit",
       "url": "https://takeuforward.org/practice/dsa/set-the-rightmost-unset-bit?tab=solution",
       "lastUpdated": "2026-12-12T10:17:42.742Z"
+    },
+    "2220-minimum-bit-flips-to-convert-number": {
+      "problemName": "2220-minimum-bit-flips-to-convert-number",
+      "platform": "leetcode",
+      "category": "Bit Manipulation",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Bit Manipulation/2220-minimum-bit-flips-to-convert-number/2220-minimum-bit-flips-to-convert-number.cpp",
+      "folderPath": "Bit Manipulation/2220-minimum-bit-flips-to-convert-number",
+      "commitMsg": "Time: 0 ms (100%), Space: 7.8 MB (97.11%) - LeetHub",
+      "url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+      "lastUpdated": "2026-12-12T10:20:27.559Z"
     }
   }
 }
