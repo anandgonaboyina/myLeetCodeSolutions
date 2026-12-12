@@ -121,6 +121,18 @@
       "folderPath": "0000-Strivers-A2Z-DSA-Sheet/Bit-Manipulation/Check-if-a-Number-is-Odd-or-Not",
       "url": "https://takeuforward.org/practice/dsa/check-if-a-number-is-odd-or-not",
       "lastUpdated": "2026-12-11T13:57:30.230Z"
+    },
+    "0191-number-of-1-bits": {
+      "problemName": "0191-number-of-1-bits",
+      "platform": "leetcode",
+      "category": "Divide and Conquer",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Divide and Conquer/0191-number-of-1-bits/0191-number-of-1-bits.cpp",
+      "folderPath": "Divide and Conquer/0191-number-of-1-bits",
+      "commitMsg": "Time: 0 ms (100%), Space: 8.2 MB (38.98%) - LeetHub",
+      "url": "https://leetcode.com/problems/number-of-1-bits/",
+      "lastUpdated": "2026-12-12T10:03:27.655Z"
     }
   }
 }
