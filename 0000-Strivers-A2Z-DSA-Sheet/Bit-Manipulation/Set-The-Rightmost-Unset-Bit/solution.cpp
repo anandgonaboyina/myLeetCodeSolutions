@@ -1,3 +1,4 @@
+//by bit manipulation
 class Solution {
 public:
     int setRightmostUnsetBit(int n) {
