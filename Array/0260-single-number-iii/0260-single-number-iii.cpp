@@ -9,7 +9,7 @@ public:
         }
         for(int i=0; i<=31; i++)
         {
-            if((abxor & (1<<i) ) != 0)
+            if((abxor>>i & 1 )==1)
             {
                 diffBit = i;
                 break;
