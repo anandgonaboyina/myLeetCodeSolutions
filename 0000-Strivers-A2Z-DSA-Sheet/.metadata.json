@@ -167,6 +167,18 @@
       "commitMsg": "Time: 0 ms (100%), Space: 7.8 MB (97.11%) - LeetHub",
       "url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
       "lastUpdated": "2026-12-12T10:20:27.559Z"
+    },
+    "0137-single-number-ii": {
+      "problemName": "0137-single-number-ii",
+      "platform": "leetcode",
+      "category": "Array",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Array/0137-single-number-ii/0137-single-number-ii.cpp",
+      "folderPath": "Array/0137-single-number-ii",
+      "commitMsg": "Time: 0 ms (100%), Space: 16.4 MB (27.04%) - LeetHub",
+      "url": "https://leetcode.com/problems/single-number-ii/",
+      "lastUpdated": "2026-12-12T10:41:30.348Z"
     }
   }
 }
