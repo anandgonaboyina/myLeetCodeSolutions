@@ -236,9 +236,9 @@
       "language": "cpp",
       "githubPath": "Array/0055-jump-game/0055-jump-game.cpp",
       "folderPath": "Array/0055-jump-game",
-      "commitMsg": "Time: 0 ms (100%), Space: 52.4 MB (47.5%) - LeetHub",
-      "url": "https://leetcode.com/problems/jump-game/",
-      "lastUpdated": "2026-12-25T11:55:16.878Z"
+      "commitMsg": "Time: 1 ms (41.22%), Space: 52.1 MB (95.58%) - LeetHub",
+      "url": "https://leetcode.com/problems/jump-game/submissions/2224535369/",
+      "lastUpdated": "2026-12-25T12:05:02.588Z"
     }
   }
 }
