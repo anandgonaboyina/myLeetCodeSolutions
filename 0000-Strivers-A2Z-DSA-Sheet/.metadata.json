@@ -203,6 +203,18 @@
       "commitMsg": "Time: 9 ms (64.48%), Space: 44.7 MB (80.94%) - LeetHub",
       "url": "https://leetcode.com/problems/assign-cookies/",
       "lastUpdated": "2026-12-25T09:00:50.229Z"
+    },
+    "0860-lemonade-change": {
+      "problemName": "0860-lemonade-change",
+      "platform": "leetcode",
+      "category": "Array",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Array/0860-lemonade-change/0860-lemonade-change.cpp",
+      "folderPath": "Array/0860-lemonade-change",
+      "commitMsg": "Time: 0 ms (100%), Space: 87.1 MB (67.78%) - LeetHub",
+      "url": "https://leetcode.com/problems/lemonade-change/",
+      "lastUpdated": "2026-12-25T09:18:49.774Z"
     }
   }
 }
