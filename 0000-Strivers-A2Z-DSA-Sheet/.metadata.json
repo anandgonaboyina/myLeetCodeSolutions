@@ -215,6 +215,18 @@
       "commitMsg": "Time: 0 ms (100%), Space: 87 MB (67.78%) - LeetHub",
       "url": "https://leetcode.com/problems/lemonade-change/",
       "lastUpdated": "2026-12-25T09:47:41.544Z"
+    },
+    "1710-maximum-units-on-a-truck": {
+      "problemName": "1710-maximum-units-on-a-truck",
+      "platform": "leetcode",
+      "category": "Array",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Array/1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
+      "folderPath": "Array/1710-maximum-units-on-a-truck",
+      "commitMsg": "Time: 5 ms (36.83%), Space: 20.6 MB (23.87%) - LeetHub",
+      "url": "https://leetcode.com/problems/maximum-units-on-a-truck/submissions/2224505215/",
+      "lastUpdated": "2026-12-25T10:54:34.724Z"
     }
   }
 }
