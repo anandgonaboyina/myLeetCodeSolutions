@@ -5,29 +5,28 @@ public:
        int fives=0, tens=0;
        for(int b : bills)
        {
-        if(b==5)
-        {
-            fives++; continue;
-        }
-        else if((b==10 || b==20) && fives == 0)
-            return false;
-        else  if(b==20 && (tens ==0 && fives <=2))
-            return false;
-        if(b==10)
-            { 
-                fives--;
-                tens++;
-            }
-        else if(b==20)
+            if(b==5)
             {
-                if(tens >=1 && fives >=1)
-                {
+                fives++;
+            }
+            else if(b==10)
+            {
+                if(fives == 0)
+                    return false;
+                fives--; tens++;
+            }
+            else
+            {
+                if(fives == 0 || (tens==0 & fives <=2) ||  (tens==1 && fives ==0))
+                    return false;
+                if(tens>0 && fives>=1)
+                {    
                     fives--; tens--;
                 }
-                else 
+                else
                     fives -=3;
             }
-       } 
+        }
        return true;
     }
 };
