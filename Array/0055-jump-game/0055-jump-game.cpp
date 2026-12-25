@@ -2,13 +2,13 @@ class Solution {
 public:
     bool canJump(vector<int>& nums) {
         int pmax=0;
+        int n =nums.size();
         for(int i=0; i<nums.size(); i++)
         {
-            if(pmax <= (i+ nums[i]))
-                pmax = i+nums[i];
-            if(pmax >= nums.size())
-                return true;
-            if(pmax == i && i != (nums.size()-1))
+            pmax = max(pmax, i+nums[i]);
+            if(pmax >= n-1)
+                return  true;
+            if(pmax == i)
                 return false;
         }
         return true;
