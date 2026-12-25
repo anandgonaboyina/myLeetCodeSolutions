@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0410-split-array-largest-sum](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0560-subarray-sum-equals-k) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0455-assign-cookies) |
 | [1903-largest-odd-number-in-string](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
@@ -366,5 +370,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0455-assign-cookies) |
 <!---LeetCode Topics End-->
 
