@@ -227,6 +227,18 @@
       "commitMsg": "Time: 9 ms (21.96%), Space: 20.8 MB (21.71%) - LeetHub",
       "url": "https://leetcode.com/problems/maximum-units-on-a-truck/submissions/2224505675/",
       "lastUpdated": "2026-12-25T10:55:47.455Z"
+    },
+    "0055-jump-game": {
+      "problemName": "0055-jump-game",
+      "platform": "leetcode",
+      "category": "Array",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Array/0055-jump-game/0055-jump-game.cpp",
+      "folderPath": "Array/0055-jump-game",
+      "commitMsg": "Time: 1 ms (41.22%), Space: 52.2 MB (85.02%) - LeetHub",
+      "url": "https://leetcode.com/problems/jump-game/",
+      "lastUpdated": "2026-12-25T11:55:10.228Z"
     }
   }
 }
