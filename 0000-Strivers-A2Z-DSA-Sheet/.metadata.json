@@ -212,9 +212,9 @@
       "language": "cpp",
       "githubPath": "Array/0860-lemonade-change/0860-lemonade-change.cpp",
       "folderPath": "Array/0860-lemonade-change",
-      "commitMsg": "Time: 0 ms (100%), Space: 87 MB (89.36%) - LeetHub",
+      "commitMsg": "Time: 0 ms (100%), Space: 87 MB (67.78%) - LeetHub",
       "url": "https://leetcode.com/problems/lemonade-change/",
-      "lastUpdated": "2026-12-25T09:37:53.665Z"
+      "lastUpdated": "2026-12-25T09:47:41.544Z"
     }
   }
 }
