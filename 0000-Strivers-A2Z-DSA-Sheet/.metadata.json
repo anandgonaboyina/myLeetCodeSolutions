@@ -200,9 +200,9 @@
       "language": "cpp",
       "githubPath": "Array/0455-assign-cookies/0455-assign-cookies.cpp",
       "folderPath": "Array/0455-assign-cookies",
-      "commitMsg": "Time: 11 ms (22.11%), Space: 44.6 MB (95.02%) - LeetHub",
-      "url": "https://leetcode.com/problems/assign-cookies/submissions/2224455789/",
-      "lastUpdated": "2026-12-25T09:00:36.606Z"
+      "commitMsg": "Time: 9 ms (64.48%), Space: 44.7 MB (80.94%) - LeetHub",
+      "url": "https://leetcode.com/problems/assign-cookies/",
+      "lastUpdated": "2026-12-25T09:00:50.229Z"
     }
   }
 }
