@@ -19,7 +19,7 @@ public:
             else
             {
                 units += (truckSize - s) * box[1];
-                break;
+                break;    //orelse s = truckSize;
             }
         }
         return units;
