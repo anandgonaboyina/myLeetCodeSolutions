@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0705-design-hashset) |
+| [0860-lemonade-change](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0875-koko-eating-bananas) |
 | [0992-subarrays-with-k-different-integers](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/Array/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/anandgonaboyina/myLeetCodeSolutions/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
