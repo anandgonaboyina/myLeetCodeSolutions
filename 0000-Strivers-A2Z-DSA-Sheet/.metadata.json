@@ -191,6 +191,18 @@
       "commitMsg": "Time: 0 ms (100%), Space: 13.8 MB (53.82%) - LeetHub",
       "url": "https://leetcode.com/problems/single-number-iii/",
       "lastUpdated": "2026-12-12T11:14:17.977Z"
+    },
+    "0455-assign-cookies": {
+      "problemName": "0455-assign-cookies",
+      "platform": "leetcode",
+      "category": "Array",
+      "subcategory": "",
+      "language": "cpp",
+      "githubPath": "Array/0455-assign-cookies/0455-assign-cookies.cpp",
+      "folderPath": "Array/0455-assign-cookies",
+      "commitMsg": "Time: 9 ms (64.48%), Space: 44.7 MB (80.94%) - LeetHub",
+      "url": "https://leetcode.com/problems/assign-cookies/",
+      "lastUpdated": "2026-12-25T08:42:48.680Z"
     }
   }
 }
