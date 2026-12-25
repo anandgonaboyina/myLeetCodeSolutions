@@ -1,3 +1,44 @@
+//clean approach
+class Solution {
+public:
+    bool lemonadeChange(vector<int>& bills) {
+       int fives=0, tens=0;
+       for(int b : bills)
+       {
+        if(b==5)
+        {
+            fives++; continue;
+        }
+        else if((b==10 || b==20) && fives == 0)
+            return false;
+        else  if(b==20 && (tens ==0 && fives <=2))
+            return false;
+        if(b==10)
+            { 
+                fives--;
+                tens++;
+            }
+        else if(b==20)
+            {
+                if(tens >=1 && fives >=1)
+                {
+                    fives--; tens--;
+                }
+                else 
+                    fives -=3;
+            }
+       } 
+       return true;
+    }
+};
+
+
+
+
+
+//boot force solution 
+// got 100% beats
+/*
 class Solution {
 public:
     bool lemonadeChange(vector<int>& bills) {
@@ -29,3 +70,4 @@ public:
         return true;
     }
 };
+*/
