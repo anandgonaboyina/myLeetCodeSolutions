@@ -9,11 +9,10 @@ public:
         {
             if(gd != g.end() && x < *gd)
                 continue;
-            else if(gd != g.end() && x >= *gd)
-            {
-                ans++;
-                gd++;
-            }
+            ans++;
+            gd++;
+            if(gd == g.end())
+                break;
         }
         return ans;
     }
